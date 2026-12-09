@@ -95,6 +95,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -124,6 +125,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -197,6 +199,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2089-find-target-indices-after-sorting-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
@@ -476,4 +479,8 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
