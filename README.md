@@ -126,6 +126,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -200,6 +201,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2089-find-target-indices-after-sorting-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -395,6 +397,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
