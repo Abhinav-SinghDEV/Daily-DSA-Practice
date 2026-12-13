@@ -90,6 +90,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0224-basic-calculator](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0224-basic-calculator) |
 | [0282-expression-add-operators](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
+| [0848-shifting-letters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0848-shifting-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -189,6 +190,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0848-shifting-letters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0848-shifting-letters) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -420,6 +422,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
