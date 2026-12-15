@@ -117,6 +117,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -191,6 +192,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0848-shifting-letters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0848-shifting-letters) |
@@ -299,6 +301,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -356,6 +359,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
@@ -370,6 +374,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1905-count-sub-islands) |
