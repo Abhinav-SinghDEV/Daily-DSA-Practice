@@ -199,6 +199,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
+| [0174-dungeon-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0419-battleships-in-a-board) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -293,6 +294,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0087-scramble-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0087-scramble-string) |
+| [0174-dungeon-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0174-dungeon-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -393,6 +395,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0174-dungeon-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
