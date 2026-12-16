@@ -121,6 +121,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0301-remove-invalid-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0695-max-area-of-island) |
+| [1034-coloring-a-border](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
@@ -201,6 +202,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0848-shifting-letters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0848-shifting-letters) |
+| [1034-coloring-a-border](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -371,6 +373,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0419-battleships-in-a-board](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0695-max-area-of-island) |
+| [1034-coloring-a-border](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
@@ -389,6 +392,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0419-battleships-in-a-board](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0695-max-area-of-island) |
+| [1034-coloring-a-border](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1034-coloring-a-border) |
 | [1254-number-of-closed-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1905-count-sub-islands) |
