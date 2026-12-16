@@ -133,6 +133,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
@@ -153,6 +154,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0029-divide-two-integers) |
+| [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0224-basic-calculator) |
 | [0282-expression-add-operators](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0282-expression-add-operators) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -196,6 +198,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0419-battleships-in-a-board) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -499,10 +502,12 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
@@ -532,4 +537,8 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
