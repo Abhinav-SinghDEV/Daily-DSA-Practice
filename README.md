@@ -138,6 +138,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1357-apply-discount-every-n-orders](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2747-count-zero-request-servers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -228,6 +229,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2381-shifting-letters-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2381-shifting-letters-ii) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -302,6 +304,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -443,6 +446,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1267-count-servers-that-communicate) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2547-minimum-cost-to-split-an-array) |
 ## Simulation
 |  |
 | ------- |
