@@ -236,6 +236,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -303,6 +304,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3693-climbing-stairs-ii) |
@@ -475,6 +477,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2256-minimum-average-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2381-shifting-letters-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Design
 |  |
 | ------- |
@@ -546,4 +549,8 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
