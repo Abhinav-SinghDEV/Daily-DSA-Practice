@@ -235,6 +235,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -261,6 +262,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3934-smallest-unique-subarray](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
@@ -307,6 +309,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2547-minimum-cost-to-split-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3665-twisted-mirror-path-count) |
@@ -377,6 +380,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0029-divide-two-integers) |
+| [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -423,6 +427,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Segment Tree
 |  |
 | ------- |
+| [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Graph Theory
@@ -463,6 +468,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Queue
 |  |
 | ------- |
+| [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
