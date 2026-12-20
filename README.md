@@ -178,6 +178,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1021-remove-outermost-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
@@ -231,6 +232,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [2104-sum-of-subarray-ranges](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -481,6 +483,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2104-sum-of-subarray-ranges) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
@@ -493,6 +496,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2256-minimum-average-difference) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2381-shifting-letters-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2381-shifting-letters-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
