@@ -159,6 +159,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0029-divide-two-integers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0029-divide-two-integers) |
 | [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [0224-basic-calculator](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0224-basic-calculator) |
+| [0233-number-of-digit-one](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0233-number-of-digit-one) |
 | [0282-expression-add-operators](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0282-expression-add-operators) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -185,6 +186,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0224-basic-calculator) |
+| [0233-number-of-digit-one](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0233-number-of-digit-one) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -310,6 +312,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | ------- |
 | [0087-scramble-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0087-scramble-string) |
 | [0174-dungeon-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0174-dungeon-game) |
+| [0233-number-of-digit-one](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0233-number-of-digit-one) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
