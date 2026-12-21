@@ -95,6 +95,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1021-remove-outermost-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1844-replace-all-digits-with-characters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -226,6 +227,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1882-process-tasks-using-servers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1882-process-tasks-using-servers) |
 | [1905-count-sub-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1905-count-sub-islands) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
