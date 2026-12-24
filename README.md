@@ -168,6 +168,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0224-basic-calculator](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0233-number-of-digit-one) |
 | [0282-expression-add-operators](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
@@ -604,4 +605,8 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
