@@ -127,6 +127,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0200-number-of-islands](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0695-max-area-of-island) |
 | [1034-coloring-a-border](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -171,6 +172,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0319-bulb-switcher](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -409,6 +411,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [3117-minimum-sum-of-values-by-dividing-array](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3117-minimum-sum-of-values-by-dividing-array) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -420,6 +423,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [0332-reconstruct-itinerary](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0332-reconstruct-itinerary) |
 | [0419-battleships-in-a-board](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0695-max-area-of-island) |
 | [1034-coloring-a-border](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1034-coloring-a-border) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
