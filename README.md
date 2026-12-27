@@ -115,6 +115,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Backtracking
 |  |
@@ -183,6 +184,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -503,6 +505,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 | [3360-stone-removal-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
