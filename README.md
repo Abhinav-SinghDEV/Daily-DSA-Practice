@@ -86,6 +86,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0049-group-anagrams](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0087-scramble-string](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0087-scramble-string) |
 | [0224-basic-calculator](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0224-basic-calculator) |
 | [0282-expression-add-operators](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0282-expression-add-operators) |
@@ -143,6 +144,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0049-group-anagrams](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -220,6 +222,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0059-spiral-matrix-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0149-max-points-on-a-line](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0149-max-points-on-a-line) |
 | [0174-dungeon-game](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0174-dungeon-game) |
@@ -298,6 +301,7 @@ Even solving **one problem every day** leads to significant improvement over tim
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0049-group-anagrams) |
 | [0295-find-median-from-data-stream](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0332-reconstruct-itinerary](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0332-reconstruct-itinerary) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhinav-SinghDEV/Daily-DSA-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
